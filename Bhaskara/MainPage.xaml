@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Bhaskara.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="25">
+            <Image Source="bhaskaraf.png" Aspect="AspectFit"/>
+            <Label Text="Digite o valor dos coeficientes: " FontSize="15"/>
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Label Text="a ="/>
+                <Entry x:Name="A" Placeholder="a" Keyboard="Numeric"/>
+
+                <Label Text="b ="/>
+                <Entry x:Name="B" Placeholder="b" Keyboard="Numeric"/>
+
+                <Label Text="c ="/>
+                <Entry x:Name="C" Placeholder="c" Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <Button x:Name="btCalculaBhaskara" Text="Calcular as Raízes" HorizontalOptions="Fill" Clicked="btCalculaBhaskara_Clicked"/>
+
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center" VerticalOptions="Center">
+                <Label Text="As raízes são: " FontSize="15"/>
+                <Label x:Name="lbResult" Text="0,00" FontSize="20" FontAttributes="Bold" TextColor="Red"/>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
